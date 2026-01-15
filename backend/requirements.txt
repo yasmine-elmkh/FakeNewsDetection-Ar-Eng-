@@ -1,0 +1,7 @@
+langdetect
+torch
+transformers
+flask
+flask-cors
+scikit-learn
+numpy
