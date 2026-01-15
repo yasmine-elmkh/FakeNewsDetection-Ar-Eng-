@@ -1,0 +1,7 @@
+FastTextMetrics/ft_train_en.txt filter=lfs diff=lfs merge=lfs -text
+backend/models/arabert_fake_news_Ar/model.safetensors filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+backend/models/bert_fake_news_En/model.safetensors filter=lfs diff=lfs merge=lfs -text
+*.safetensors filter=lfs diff=lfs merge=lfs -text
