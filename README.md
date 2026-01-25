@@ -109,4 +109,6 @@ Invoke-RestMethod -Uri "http://localhost:5000/predict" `
 
 ## Team collaboration
 Project developed in collaboration with:
-Hanae Baraka Hasnae Nid-haddou Doha Chaddoudi
+### Hanae Baraka 
+### Hasnae Nid-haddou 
+### Doha Chaddoudi
