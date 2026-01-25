@@ -106,3 +106,7 @@ Invoke-RestMethod -Uri "http://localhost:5000/predict" `
   -Method POST `
   -ContentType "application/json" `
   -Body '{"text":"خبر عاجل عن اكتشاف علمي جديد.","model":"arabert_arabic"}'
+
+##Team collaboration
+Project developed in collaboration with:
+Hanae Baraka Hasnae Nid-haddou Doha Chaddoudi
